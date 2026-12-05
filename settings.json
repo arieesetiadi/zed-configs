@@ -1,0 +1,169 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "context_servers": {
+    "mcp-server-context7": {
+      "enabled": true,
+      "remote": false,
+      "settings": {
+        "context7_api_key": "ctx7sk-335f83d5-7f9d-416c-bf71-c22db5133cad"
+      }
+    }
+  },
+  "buffer_font_size": 16.0,
+  "cli_default_open_behavior": "existing_window",
+  "agent_buffer_font_size": 16.0,
+  "agent_ui_font_size": 16.0,
+  "outline_panel": {
+    "dock": "right"
+  },
+  "buffer_line_height": {
+    "custom": 1.7000000476837158
+  },
+  "markdown_preview": {
+    "font_size": 16.0
+  },
+  "wsl_connections": [
+    {
+      "distro_name": "Ubuntu",
+      "user": null,
+      "projects": [
+        {
+          "paths": [
+            "/home/ariee"
+          ]
+        },
+        {
+          "paths": [
+            "/home/ariee/projects/eannovate/inspection/inspection-cms"
+          ]
+        },
+        {
+          "paths": [
+            "/home/ariee/projects/personal/learn-mcp/learn-mcp-api"
+          ]
+        },
+        {
+          "paths": [
+            "/home/ariee/projects/personal/learn-n8n/n8n"
+          ]
+        },
+        {
+          "paths": [
+            "/home/ariee/projects/personal/learn-realtime/learn-realtime-api"
+          ]
+        },
+        {
+          "paths": [
+            "/usr"
+          ]
+        }
+      ]
+    }
+  ],
+  "agent": {
+    "dock": "right",
+    "threads_sidebar": {
+      "position": "left"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "proxy": "",
+  "title_bar": {
+    "show_branch_status_icon": false
+  },
+  "current_line_highlight": "all",
+  "reduce_motion": "on",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Colored Zed Icons Theme Dark"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "terminal": {
+    "font_size": 16.0,
+    "shell": "system",
+    "flexible": true,
+    "env": {
+      "EDITOR": "zed --wait",
+      "VISUAL": "zed --wait"
+    },
+    "cursor_shape": "bar",
+    "blinking": "on"
+  },
+  "project_panel": {
+    "dock": "left",
+    "auto_fold_dirs": false
+  },
+  "tabs": {
+    "git_status": false,
+    "show_close_button": "hidden"
+  },
+  "multi_cursor_modifier": "cmd_or_ctrl",
+  "sticky_scroll": {
+    "enabled": false
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "cursor_blink": true,
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000
+    }
+  },
+  "buffer_font_fallbacks": [
+    "Source Code Pro",
+    "JetBrains Mono",
+    "monospace",
+    "Hack",
+    "Courier New",
+    "Consolas"
+  ],
+  "buffer_font_family": "Fira Code",
+  "file_scan_exclusions": [
+    "**/.classpath",
+    "**/.project",
+    "**/.settings",
+    "**/.factorypath",
+    "..."
+  ],
+  "linked_edits": true,
+  "show_edit_predictions": true,
+  "line_ending": "prefer_lf",
+  "preferred_line_length": 120,
+  "agent_servers": {
+    "opencode": {
+      "default_config_options": {
+        "mode": "build",
+        "effort": "low",
+        "model": "deepseek/deepseek-flash"
+      },
+      "type": "registry"
+    },
+    "github-copilot-cli": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "VSCode Dark Modern",
+  },
+}
